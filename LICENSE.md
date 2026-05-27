@@ -15,10 +15,9 @@ Este trabalho está licenciado sob uma [Creative Commons Atribuição-NãoComerc
 - **NãoComercial** — Você não pode usar o material para fins comerciais
 - **CompartilhaIgual** — Se remixar, transformar ou criar a partir do material, deve distribuir suas contribuições sob a mesma licença
 
-### Entidades:
+### Entidade titular:
 
-- **Museu Digital de Lagoa Real** — Projeto de preservação e disseminação do patrimônio cultural de Lagoa Real, Bahia, Brasil
-- **Vozes do Sertão** — Iniciativa de documentação da cultura e história sertaneja
+- **Liga Colaborativa dos Povos** — https://ligacolaborativa.com.br
 
 ---
 
