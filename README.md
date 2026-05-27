@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏛️ Museu Digital de Lagoa Real
 
-## Getting Started
+Um projeto de preservação e disseminação do patrimônio cultural de **Lagoa Real, Bahia, Brasil**.
 
-First, run the development server:
+## 📖 Sobre o Projeto
+
+O Museu Digital de Lagoa Real é uma iniciativa para criar um acervo digital interativo que documenta a história, cultura e tradições da cidade de Lagoa Real, no sertão baiano. O projeto faz parte da iniciativa **Vozes do Sertão**, que busca preservar e compartilhar a rica herança cultural sertaneja.
+
+## 🎯 Objetivos
+
+- Documentar o patrimônio cultural material e imaterial de Lagoa Real
+- Criar experiências digitais imersivas e acessíveis
+- Preservar a memória histórica da cidade para as futuras gerações
+- Disseminar a cultura sertaneja de forma ampla e democrática
+
+## 🛠️ Tecnologias
+
+- **Framework:** [Next.js 16](https://nextjs.org/) (React 19)
+- **3D/Imersivo:** [React Three Fiber](https://docs.pmnd.rs/react-three-fiber) + [Drei](https://github.com/pmndrs/drei)
+- **Estilização:** [Tailwind CSS 4](https://tailwindcss.com/)
+- **Linguagem:** TypeScript
+
+## 🚀 Como Usar
+
+### Pré-requisitos
+
+- Node.js 18+ instalado
+- npm, yarn ou pnpm
+
+### Instalação
 
 ```bash
+# Clone o repositório
+git clone https://github.com/Projeto-Vozes-do-Sertao/museu-digital.git
+
+# Entre na pasta do projeto
+cd museu-digital
+
+# Instale as dependências
+npm install
+
+# Inicie o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse [http://localhost:3000](http://localhost:3000) para ver o resultado.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Comandos Disponíveis
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev      # Inicia servidor de desenvolvimento
+npm run build    # Gera build de produção
+npm run start    # Inicia servidor de produção
+npm run lint     # Executa ESLint
+```
 
-## Learn More
+## 📁 Estrutura do Projeto
 
-To learn more about Next.js, take a look at the following resources:
+```
+museu-digital/
+├── app/           # Páginas e rotas do Next.js
+├── public/        # Assets estáticos (imagens, modelos 3D, etc.)
+├── LICENSE.md     # Licença CC BY-NC-SA 4.0
+└── README.md      # Este arquivo
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📜 Licença
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Este projeto está licenciado sob a **Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional (CC BY-NC-SA 4.0)**.
 
-## Deploy on Vercel
+Você pode compartilhar e adaptar o material, desde que:
+- Dê os devidos créditos
+- Não use para fins comerciais
+- Distribua sob a mesma licença
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Veja o arquivo [LICENSE.md](LICENSE.md) para mais detalhes.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🤝 Contribuição
+
+Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou enviar pull requests.
+
+## 📍 Sobre Lagoa Real
+
+Lagoa Real é um município brasileiro do estado da Bahia, localizado no Alto Sertão. Rica em história e tradições, a cidade guarda um patrimônio cultural que merece ser preservado e compartilhado.
+
+---
+
+**Vozes do Sertão** — Preservando a cultura sertaneja através da tecnologia.
